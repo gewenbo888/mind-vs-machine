@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Mind vs Machine · 心智与机器" }],
     title: "Mind vs Machine — The Ten Faculties",
     description:
       "Ten cognitive faculties. Two contenders: the human brain and the rising machine. A bilingual deep-dive into where they meet, where they part, and what is at stake.",
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Mind vs Machine — The Ten Faculties of Consciousness",
     description: "Bilingual atlas of the ten faculties that separate human and AI cognition.",
