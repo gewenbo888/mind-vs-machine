@@ -120,6 +120,74 @@ export default function Home() {
           />
         </div>
       </section>
+
+      {/* Sovereign Execution Stack */}
+      <section className="border-t border-rule bg-char/30">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 py-20">
+          <SectionHeader
+            eyebrow={t("SOVEREIGN STACK · 主权执行栈", "主权执行栈 · SOVEREIGN STACK")}
+            title={t("Own the machine instead of renting it.", "拥有机器，而非租用机器。")}
+            kicker={t(
+              "Paying 10% platform tax and $1,663/mo across fragmented AI SaaS tools drains 20+ hours a week. After 29 days auditing 80 live MCP & x402 tools, however, most builders still lack owned rails — so we packaged two sovereign paths.",
+              "每月付出 10% 平台抽成与 $1,663 分散 AI 工具订阅，每周还要烧掉 20 小时。经过 29 天实测 80 套在线 MCP 与 x402 工具，但是大多数开发者仍缺自有执行通道——因此我们打包了两条主权路径。",
+            )}
+          />
+          <div className="grid md:grid-cols-2 gap-6 mt-8">
+            <a
+              href="https://psyverse.fun/pay?src=mind-vs-machine"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover-card block border border-amber/50 bg-char/50 p-8"
+            >
+              <div className="font-mono-eyebrow mb-3 text-amber">
+                {t("MASTER EDITION · $29 / $49 · 1V1 $499", "五卷全集 · ¥99 / ¥199 · 1v1 ¥2,999")}
+              </div>
+              <h3 className="font-display text-3xl mb-3">
+                {t("Reality Sovereignty", "《现实主权：一人工业联合体》")}
+              </h3>
+              <p className="text-bone/70 font-serif leading-relaxed">
+                {t(
+                  "180,000-word 5-volume treatise + offline Web-Book + Obsidian dual-link vault for organizing silicon agents into an autonomous industrial unit.",
+                  "18 万字五卷本实践论 + 离线交互 Web-Book + Obsidian 双链知识库，面向个人工业联合体与硅基智能体架构。",
+                )}
+              </p>
+              <div className="mt-5 font-mono text-xs text-amber">
+                {t("Unlock via psyverse.fun/pay →", "前往数字自贩机解锁 →")}
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=mind-vs-machine"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover-card block border border-rule bg-char/40 p-8"
+            >
+              <div className="font-mono-eyebrow mb-3">
+                {t("PRODUCTION BUNDLE · $59 VS $1,663", "生产套件 · $59 打包（原价 $1,663）")}
+              </div>
+              <h3 className="font-display text-3xl mb-3">
+                {t("Sovereign AI Hub (79 Tools · 77 Kits)", "Sovereign AI Hub（79 工具 · 77 源码包）")}
+              </h3>
+              <p className="text-bone/70 font-serif leading-relaxed">
+                {t(
+                  "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.",
+                  "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
+                )}
+              </p>
+              <div className="mt-5 font-mono text-xs text-amber">
+                {t("Open Sovereign AI Hub →", "进入 Sovereign AI Hub →")}
+              </div>
+            </a>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs text-bone/60">
+            <a href="https://ai-for-money.psyverse.fun/?src=mind-vs-machine" target="_blank" rel="noopener noreferrer" className="hover:text-amber">
+              {t("AI for Money Playbooks ↗", "AI 搞钱实战配方库 ↗")}
+            </a>
+            <a href="https://psyverse.fun/payment?src=mind-vs-machine" target="_blank" rel="noopener noreferrer" className="hover:text-amber">
+              {t("WeChat · Alipay · Base USDC · PayPal ↗", "微信 · 支付宝 · Base USDC · PayPal ↗")}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
