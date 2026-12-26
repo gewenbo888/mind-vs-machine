@@ -27,8 +27,9 @@ export function Footer() {
         <div>
           <div className="font-mono-eyebrow mb-3">{t("PORTFOLIO", "组合")}</div>
           <ul className="space-y-1 text-bone/70">
-            <li><a className="hover:text-amber" href="https://psyverse.fun/pay?src=mind-vs-machine" target="_blank" rel="noopener noreferrer">{t("Reality Sovereignty ($29/$49)", "《现实主权》(¥99/¥199)")}</a></li>
-            <li><a className="hover:text-amber" href="https://sovereign-ai.psyverse.fun/?src=mind-vs-machine" target="_blank" rel="noopener noreferrer">{t("77 AI Kits ($59)", "77 套 AI 源码 ($59)")}</a></li>
+            <li><a className="hover:text-amber" href="https://psyverse.fun/pay?src=mind-vs-machine&sku=master" target="_blank" rel="noopener noreferrer">{t("Reality Sovereignty ($29/$49)", "《现实主权》(¥99/¥199)")}</a></li>
+            <li><a className="hover:text-amber" href="https://psyverse.fun/pay?src=mind-vs-machine&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer">{t("81 AI Kits ($59)", "81 套 AI 源码 ($59)")}</a></li>
+            <li><a className="hover:text-amber" href="https://sovereign-ai.psyverse.fun/?src=mind-vs-machine" target="_blank" rel="noopener noreferrer">{t("83 Live x402 APIs", "83 款在线 x402 工具")}</a></li>
             <li><a className="hover:text-amber" href="https://ai-for-money.psyverse.fun/?src=mind-vs-machine" target="_blank" rel="noopener noreferrer">{t("AI for Money", "AI 搞钱配方")}</a></li>
             <li><a className="hover:text-amber" href="https://psyverse.fun/payment?src=mind-vs-machine" target="_blank" rel="noopener noreferrer">{t("Payment", "统一收款")}</a></li>
             <li><a className="hover:text-amber" href="https://psyverse.fun" target="_blank" rel="noopener">psyverse.fun</a></li>

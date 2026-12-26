@@ -128,13 +128,13 @@ export default function Home() {
             eyebrow={t("SOVEREIGN STACK · 主权执行栈", "主权执行栈 · SOVEREIGN STACK")}
             title={t("Own the machine instead of renting it.", "拥有机器，而非租用机器。")}
             kicker={t(
-              "Paying 10% platform tax and $1,663/mo across fragmented AI SaaS tools drains 20+ hours a week. After 29 days auditing 80 live MCP & x402 tools, however, most builders still lack owned rails — so we packaged two sovereign paths.",
-              "每月付出 10% 平台抽成与 $1,663 分散 AI 工具订阅，每周还要烧掉 20 小时。经过 29 天实测 80 套在线 MCP 与 x402 工具，但是大多数开发者仍缺自有执行通道——因此我们打包了两条主权路径。",
+              "12% platform tax and $1,739 in fragmented AI SaaS tools drain 20+ hours a week. After 30 days auditing 83 live MCP & x402 tools, however, most builders still lack owned rails — so we packaged two direct ?sku= sovereign paths.",
+              "每月 12% 平台抽成与 $1,739 分散 AI 工具订阅白白烧掉 20+ 小时。经过 30 天实测 83 套在线 MCP 与 x402 工具，但是大多数开发者仍缺自有执行通道——因此我们打包了两条直达 ?sku= 的主权路径。",
             )}
           />
           <div className="grid md:grid-cols-2 gap-6 mt-8">
             <a
-              href="https://psyverse.fun/pay?src=mind-vs-machine"
+              href="https://psyverse.fun/pay?src=mind-vs-machine&sku=master"
               target="_blank"
               rel="noopener noreferrer"
               className="hover-card block border border-amber/50 bg-char/50 p-8"
@@ -152,33 +152,39 @@ export default function Home() {
                 )}
               </p>
               <div className="mt-5 font-mono text-xs text-amber">
-                {t("Unlock via psyverse.fun/pay →", "前往数字自贩机解锁 →")}
+                {t("Unlock Master Edition via ?sku=master →", "直达自贩机解锁 ?sku=master →")}
               </div>
             </a>
             <a
-              href="https://sovereign-ai.psyverse.fun/?src=mind-vs-machine"
+              href="https://psyverse.fun/pay?src=mind-vs-machine&sku=sovereign-ai#arsenal"
               target="_blank"
               rel="noopener noreferrer"
               className="hover-card block border border-rule bg-char/40 p-8"
             >
               <div className="font-mono-eyebrow mb-3">
-                {t("PRODUCTION BUNDLE · $59 VS $1,663", "生产套件 · $59 打包（原价 $1,663）")}
+                {t("ALL-81-KIT BUNDLE · $59 VS $1,739 (SAVE $1,680)", "81 件套源码 · $59 打包（原价 $1,739 · 省 $1,680）")}
               </div>
               <h3 className="font-display text-3xl mb-3">
-                {t("Sovereign AI Hub (79 Tools · 77 Kits)", "Sovereign AI Hub（79 工具 · 77 源码包）")}
+                {t("Sovereign AI Hub (83 Tools · 81 Kits)", "Sovereign AI Hub（83 工具 · 81 源码包）")}
               </h3>
               <p className="text-bone/70 font-serif leading-relaxed">
                 {t(
-                  "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.",
-                  "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
+                  "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.",
+                  "83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
                 )}
               </p>
               <div className="mt-5 font-mono text-xs text-amber">
-                {t("Open Sovereign AI Hub →", "进入 Sovereign AI Hub →")}
+                {t("Unlock All-81-Kit ($59) via ?sku=sovereign-ai →", "直达解锁 81 件套 ($59) →")}
               </div>
             </a>
           </div>
           <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs text-bone/60">
+            <a href="https://sovereign-ai.psyverse.fun/?src=mind-vs-machine" target="_blank" rel="noopener noreferrer" className="text-amber hover:underline">
+              {t("Browse 83 Live x402 Tools ↗", "浏览 83 款在线 x402 工具 ↗")}
+            </a>
+            <a href="https://psyverse.fun/pay?src=mind-vs-machine&sku=solofoundry#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-amber">
+              {t("Solo Foundry Kit ($29) ↗", "Solo Foundry 独立建造包 (¥99/$29) ↗")}
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=mind-vs-machine" target="_blank" rel="noopener noreferrer" className="hover:text-amber">
               {t("AI for Money Playbooks ↗", "AI 搞钱实战配方库 ↗")}
             </a>
